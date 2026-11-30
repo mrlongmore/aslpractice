@@ -616,7 +616,7 @@
                             camera.position.set(0, 0, 4.2);
                             loader = new THREE.GLTFLoader();
                         }
-                        loader.load(`./assets/${item.model}`, gltf => {
+                        loader.load(`./assets/food_assets/${item.model}`, gltf => {
                             const model = gltf.scene;
                             const bounds = new THREE.Box3().setFromObject(model);
                             const size = bounds.getSize(new THREE.Vector3());
